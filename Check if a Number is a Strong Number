@@ -1,0 +1,20 @@
+class Solution {
+    String isStrongNumber(int n) {
+        int original =n;
+        int sum =0;
+        // Your code goes here
+        while(n>0){
+            int lastdigit = n%10;
+            int fact = 1;
+            for(int i=lastdigit;i>0;i--){
+                fact = fact*i;
+            }
+            sum = sum +fact;
+            n = n/10;
+        }
+        if(sum == original){
+            return "Yes";
+        }
+        return "No";
+    }
+}
