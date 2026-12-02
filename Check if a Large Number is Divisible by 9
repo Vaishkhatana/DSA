@@ -1,0 +1,17 @@
+class Solution {
+    public boolean isDivisibleBy9(String s) {
+        
+        int sum =0;
+        for(int i=0;i<s.length();i++){
+            sum =sum + (s.charAt(i) -'0');
+
+        }
+
+        if(sum%9==0){
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
+}
