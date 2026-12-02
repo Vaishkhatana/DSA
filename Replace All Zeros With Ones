@@ -1,0 +1,22 @@
+class Solution {
+    public int replaceZerosWithOnes(int N) {
+        
+        int reverse =0;
+        int reverse2 =0;
+        while(N>0){
+            int ld = N%10;
+            if(ld ==0){
+                ld=1;
+            }
+            reverse = reverse*10+ld;
+            N=N/10;
+        }
+        while(reverse>0){
+            int ld = reverse%10;
+            reverse2 = reverse2*10+ld;
+            reverse=reverse/10;
+        }
+        return reverse2;
+
+    }
+}
